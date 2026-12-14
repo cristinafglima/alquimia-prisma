@@ -1,0 +1,76 @@
+{
+ "nome": "Rafa",
+ "nomeCompleto": "Rafaela Donato",
+ "youtube": "https://youtu.be/yxOwxcXzAHk",
+ "capitulos": [
+  { "t": "0:00", "titulo": "Boas-vindas" },
+  { "t": "0:54", "titulo": "Formato do rosto" },
+  { "t": "1:57", "titulo": "Terços faciais" },
+  { "t": "5:00", "titulo": "Sobrancelhas e moldura" },
+  { "t": "6:17", "titulo": "Temperamento" },
+  { "t": "8:14", "titulo": "Olhos e nariz" },
+  { "t": "10:26", "titulo": "Boca e queixo" },
+  { "t": "11:39", "titulo": "Luzes" },
+  { "t": "14:40", "titulo": "Corte" },
+  { "t": "16:02", "titulo": "Acessórios" },
+  { "t": "18:34", "titulo": "Para finalizar" }
+ ],
+ "hero": "Este é o seu espaço. Um novo olhar sobre o que a sua imagem comunica — e sobre como usar luzes, corte e acessórios para trazer mais leveza, juventude e aquele ar de mulher sempre bem cuidada, sem deixar de ser você.",
+ "descobertas": {
+  "intro": "O visagismo não busca encaixar você em um padrão de beleza. Ele amplia a percepção sobre a sua própria imagem, para que você a use de forma mais consciente e intencional.",
+  "cards": [
+   { "titulo": "Seu rosto", "texto": "Oval: contorno curvo e contínuo, sem vértices, mais comprido do que largo.", "foto": "rosto.jpg", "link": "orientacoes" },
+   { "titulo": "Seu olhar", "texto": "Olhos grandes e escuros: o ponto de maior intensidade do seu rosto.", "foto": "olhar.jpg", "link": "orientacoes" },
+   { "titulo": "A moldura", "texto": "O liso longo e repartido ao meio aprofunda a expressão e deixa a imagem mais séria.", "foto": "linhas.jpg", "link": "orientacoes" },
+   { "titulo": "Luzes", "texto": "Do meio para as pontas, raiz natural: como se você tivesse saído no sol.", "foto": "luz.jpg", "link": "destaque" },
+   { "titulo": "Corte", "texto": "Camadas longas que mantêm o liso espelhado e trazem acabamento.", "foto": "corte.jpg", "link": "orientacoes" },
+   { "titulo": "Acessórios", "texto": "Argola lisa e dourada, pontinhos de luz e ear cuff para iluminar o rosto.", "foto": "acessorios.jpg", "link": "orientacoes" }
+  ]
+ },
+ "frase": "“Às vezes o que a gente precisa não é mudar quem a gente é. É só descobrir <i>uma maneira nova de se enxergar.</i>”",
+ "destaque": {
+  "navLabel": "Suas luzes",
+  "eyebrow": "O CENTRO DO SEU PEDIDO",
+  "titulo": "Luz na moldura,<br><i>naturalidade na raiz.</i>",
+  "intro": "Luzes que iluminam a sua cor natural sem mudar a tonalidade do cabelo e sem deixar você loira demais. A mudança vai sendo percebida aos poucos.",
+  "itens": [
+   {
+    "arte": "Raiz<br><i>natural.</i>",
+    "eyebrow": "ZERO MANUTENÇÃO",
+    "titulo": "Nada muda na raiz.",
+    "paragrafos": ["A raiz continua no seu castanho natural, sem nenhuma intervenção nessa região. Assim você não depende de retoques e o crescimento do cabelo não marca."]
+   },
+   {
+    "arte": "Do meio<br><i>às pontas.</i>",
+    "escuro": true,
+    "eyebrow": "LUZ NA MOLDURA",
+    "titulo": "Caramelo dourado, 2 a 3 tons acima do seu castanho.",
+    "paragrafos": ["As luzes aparecem do meio para as pontas, desenhando a moldura do rosto, com um leve degradê. O seu subtom neutro-quente continua ali."],
+    "lista": ["Mechas finas e bem distribuídas, sem destaque na frente.", "Intervalos do seu tom natural preservados entre as mechas, para você não se sentir loira demais.", "Brilho e profundidade, como se você tivesse saído no sol."]
+   },
+   {
+    "arte": "Fio<br><i>protegido.</i>",
+    "eyebrow": "PARTE DA ESTRATÉGIA",
+    "titulo": "Cuidado com um fio fino e ressecado.",
+    "paragrafos": ["Como o seu cabelo tem histórico de fios finos, ressecamento e frizz, quanto mais química, mais ressecamento. Por isso a escolha é por coloração com super clareadora, e não pó descolorante, neste momento."],
+    "lista": ["Clareamento moderado.", "Protetor de fibra no processo.", "Plano de hidratação: parte da estratégia, não um extra."]
+   }
+  ]
+ },
+ "orientacoes": {
+  "itens": [
+   { "titulo": "Formato do rosto", "html": "<p>Seu rosto é <strong>oval</strong>: contorno curvo e contínuo, testa um pouco mais estreita que as maçãs, e mandíbula que vai afinando até um <strong>queixo arredondado</strong>. Ele é <strong>mais comprido do que largo</strong>, com tendência ao alongado.</p><p>A testa e a mandíbula <strong>não têm vértices</strong> — aqueles cantos que formariam um quadradinho. É um rosto sempre curvo, que transmite <strong>suavidade</strong>.</p>" },
+   { "titulo": "Terços faciais", "html": "<p>O seu <strong>terço inferior</strong> (o campo da ação) é o maior e o que mais conduz o rosto. Ele indica uma tendência natural a <strong>agir primeiro</strong>, depois sentir e só então pensar sobre o que fez — com um queixo arredondado e uma mandíbula suave, que mostram uma pessoa que age de forma natural, sem ser briguenta.</p><p>Essas medidas são <strong>referências de estudo, não regras</strong>: mostram tendências, não definem quem você é. E, por você ser muito jovem, o rosto ainda vai mudar com o tempo. Hoje, a sua comunicação visual transmite <strong>juventude, beleza e intensidade</strong>.</p>" },
+   { "titulo": "Sobrancelhas", "html": "<p>Retas, com uma curvatura bem no finzinho. Transmitem <strong>firmeza e seriedade</strong>, principalmente com o rosto neutro.</p><p>Sugestão: um <strong>leve arco</strong> para tirar o “retão” da sobrancelha e abrir a expressão.</p>" },
+   { "titulo": "A moldura do cabelo", "html": "<p>O cabelo liso, longo e repartido ao meio <strong>concentra o peso ao redor do rosto</strong> e aprofunda a expressão no campo das emoções. O contraste é esse: o rosto é suave e jovem, mas a moldura vertical deixa a imagem <strong>mais séria e mais pesada</strong> do que você realmente é.</p><p>A linha capilar arredondada e o comprimento muito longo também alongam o rosto. Quando quiser transmitir mais leveza e acessibilidade, use o cabelo com <strong>algumas ondas suaves</strong> — sem abrir mão do liso que você ama no dia a dia.</p>" },
+   { "titulo": "Temperamento (uma hipótese)", "html": "<p>A sua imagem atual conversa muito com o <strong>temperamento melancólico</strong>, que comunica profundidade, introspecção e refinamento. Em algumas situações, isso pode afastar as pessoas.</p><p>Como a sua intenção é parecer <strong>mais jovem e mais bem cuidada</strong>, vale trazer um toque do <strong>sanguíneo</strong> — mais luz, frescor e alegria — com alguns elementos, sem eliminar o que é seu. Se quiser, pesquise um pouco mais sobre os temperamentos.</p>" },
+   { "titulo": "Olhos e nariz", "html": "<p>Seus <strong>olhos são grandes, escuros e simétricos</strong> — o ponto de maior intensidade do seu rosto, a primeira coisa que as pessoas notam. São emoldurados pelo cabelo, o que concentra ainda mais a atenção ali.</p><p>O <strong>nariz é reto, de ponta delicada</strong>, e transmite elegância e refinamento. Essa pontinha arredondada “puxa para cima”: leva o olhar das pessoas para o campo de cima do rosto, o do pensamento — muito importante para ser ouvida, hoje e em reuniões no futuro.</p>" },
+   { "titulo": "Boca e queixo", "html": "<p>Lábios de <strong>tamanho mediano</strong>, tudo ok com eles. Existe uma pequena assimetria em um dos lados da boca — nada demais. Se no futuro você quiser deixá-la mais simétrica, é possível <strong>preencher levemente esse lado</strong>.</p><p>O <strong>queixo arredondado</strong>, no terço da ação, mostra que você age de uma forma mais natural.</p>" },
+   { "titulo": "Luzes", "html": "<p><strong>Raiz natural</strong>, sem manutenção. <strong>Luzes do meio para as pontas</strong>, desenhando a moldura do rosto, em tom caramelo dourado, 2 a 3 tons acima do seu castanho, com um leve degradê. Mechas finas, bem distribuídas, <strong>sem destaque na frente</strong>, preservando intervalos do seu tom natural.</p><p>Pelo histórico de fios finos e ressecados: coloração com <strong>super clareadora</strong> (sem pó descolorante neste momento), clareamento moderado, protetor de fibra e um <strong>plano de hidratação</strong> como parte da estratégia.</p>" },
+   { "titulo": "Corte", "html": "<p>Respeitando o seu limite de <strong>no máximo quatro dedos</strong> e o liso, o corte entra só para dar acabamento e desenhar a moldura onde as luzes aparecem.</p><p><strong>Camadas longas</strong> que começam na altura do queixo e descem até a clavícula, com um repicadinho na frente. Você mantém o <strong>liso reto e espelhado</strong>, mas ganha brilho, pontas cheias e uma imagem mais cuidada — inclusive ao soltar um coque. A finalização continua só com secador, e o comprimento de trás se mantém. É opcional: uma sugestão para trazer mais delicadeza.</p>" },
+   { "titulo": "Brincos e acessórios", "html": "<p>As argolinhas e os piercings são uma pista da sua identidade — vale trabalhar a favor disso com <strong>uma argola um pouquinho maior, lisa e dourada</strong>: a curva e a largura trazem horizontalidade ao terço inferior e mais luz para perto do rosto.</p><p>No dia a dia, <strong>pontinhos de luz</strong> deixam a imagem mais delicada e jovem. E um <strong>ear cuff</strong> traz modernidade e vira um acessório de assinatura, principalmente com o cabelo atrás da orelha. Evite brincos longos e finos como escolha principal: eles reforçam o alongamento.</p>" },
+   { "titulo": "Atenção para o rosto", "html": "<p>A tendência é olhar para onde o cabelo termina. Como o seu é muito longo, o olhar desce para a parte inferior do corpo. Para trazer a atenção de volta ao rosto, use <strong>elementos nessa região</strong>: um colar, uma gola, <strong>decotes horizontais</strong>.</p>" },
+   { "titulo": "Tudo em conjunto", "html": "<p>Sua intenção: ser vista como <strong>uma mulher mais jovem, com aspecto de bem cuidada, sempre arrumada</strong>. Luzes, camadas longas, ondas de vez em quando, um leve arco na sobrancelha, ouro pequeno e decotes horizontais — <strong>uma andorinha só não faz verão</strong>. É o conjunto que transmite essa mensagem.</p><p>Não existe necessidade de transformar tudo de uma vez: experimente, descubra novas possibilidades e construa essa imagem no seu próprio tempo.</p>" }
+  ]
+ }
+}
