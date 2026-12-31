@@ -1,0 +1,82 @@
+{
+ "nome": "Eliana",
+ "nomeCompleto": "Eliana Rego",
+ "youtube": "https://youtu.be/cVKOYBcCBx8",
+ "capitulos": [
+  { "t": "0:00", "titulo": "Boas-vindas" },
+  { "t": "1:01", "titulo": "Formato do rosto" },
+  { "t": "2:08", "titulo": "A testa" },
+  { "t": "4:04", "titulo": "Sobrancelhas" },
+  { "t": "4:33", "titulo": "O olhar" },
+  { "t": "5:43", "titulo": "A boca" },
+  { "t": "6:31", "titulo": "Pele e maquiagem" },
+  { "t": "6:51", "titulo": "Mandíbula e queixo" },
+  { "t": "7:39", "titulo": "Os terços da face" },
+  { "t": "9:07", "titulo": "A cor do cabelo" },
+  { "t": "13:39", "titulo": "Corte e volume" },
+  { "t": "16:46", "titulo": "Os óculos" },
+  { "t": "20:31", "titulo": "Brincos e acessórios" },
+  { "t": "21:45", "titulo": "Colares e decotes" },
+  { "t": "23:03", "titulo": "A sua nova imagem" },
+  { "t": "24:57", "titulo": "Para finalizar" }
+ ],
+ "hero": "Este é o seu espaço. Um novo olhar sobre um rosto que é todo acolhimento — e sobre como tirar o peso da moldura, trazer calor para perto da pele e deixar o seu sorriso conduzir a sua imagem.",
+ "descobertas": {
+  "intro": "O visagismo não coloca ninguém numa caixinha. Cada orientação aqui é uma possibilidade, não uma obrigação: o mais importante é reconhecer o que faz sentido para você neste momento.",
+  "cards": [
+   { "titulo": "Seu rosto", "texto": "Oval, de linhas curvas e transições suaves, sem vértices: tudo comunica acolhimento.", "foto": "rosto.jpg", "link": "orientacoes" },
+   { "titulo": "O olhar que sorri", "texto": "Seus olhos sorriem junto com a boca — simpatia e carisma que merecem destaque.", "foto": "olhar.jpg", "link": "orientacoes" },
+   { "titulo": "A cor do cabelo", "texto": "Sair do preto sem chegar no loiro: chocolate, avelã, castanho dourado bege.", "foto": "luz.jpg", "link": "destaque" },
+   { "titulo": "Corte e volume", "texto": "Comprimento preservado, camadas suaves e contorno marcado só na frente.", "foto": "corte.jpg", "link": "orientacoes" },
+   { "titulo": "Os óculos", "texto": "Um gatinho suave em tartaruga mel levanta o olhar e entrega eficiência.", "foto": "oculos.jpg", "link": "orientacoes" },
+   { "titulo": "Acessórios", "texto": "Dourado na altura das maçãs, linhas horizontais no colo, cor quente perto do rosto.", "foto": "acessorios.jpg", "link": "orientacoes" }
+  ]
+ },
+ "frase": "“Tirar o peso da moldura e deixar <i>o sorriso conduzir.</i>”",
+ "destaque": {
+  "navLabel": "Sua cor",
+  "eyebrow": "A PROPOSTA DE COR",
+  "titulo": "Sair do preto,<br><i>sem chegar no loiro.</i>",
+  "intro": "O cabelo quase preto é prático e seguro, mas hoje está muito mais escuro do que a sua pele: o contraste pesa, acentua sombras e linhas de expressão e briga com as sardinhas. O alvo é um chocolate, um avelã, um castanho dourado bege — nada de loiro, nada de ruivo, nada de laranja ou amarelão.",
+  "itens": [
+   {
+    "arte": "Limpeza<br><i>de cor.</i>",
+    "eyebrow": "SEM MEXER MUITO",
+    "titulo": "Gloss castanho natural.",
+    "paragrafos": ["Uma limpeza de cor, como já fizemos no passado, para tirar o preto e trazer um reflexo que unifica as pontas desbotadas com a cor da raiz e devolve o brilho para perto do seu rosto."]
+   },
+   {
+    "arte": "Luz<br><i>na frente.</i>",
+    "escuro": true,
+    "eyebrow": "ILUMINAR ONDE A COR ENCOSTA NA PELE",
+    "titulo": "Mechas finas, dois tons acima da base.",
+    "paragrafos": ["Um esfumado na raiz e uma iluminação que vai clareando aos poucos o contorno e alguns fios de dentro, para valorizar as camadas e a área do sorriso."],
+    "lista": ["Manutenção mínima.", "Ilusão de volume para o fio fino — o claro “engorda” o fio, como na roupa.", "Descoloração pequena, sempre protegendo o fio."]
+   },
+   {
+    "arte": "Morena<br><i>iluminada.</i>",
+    "eyebrow": "MAIS LUZ, MANUTENÇÃO MAIS LONGA",
+    "titulo": "Um ponto de luz um pouco maior.",
+    "paragrafos": ["A iluminação começa um pouco mais de cima. Como você colore a raiz, ela vai descendo de um mês para o outro com naturalidade — então essa opção aguenta mais tempo entre as visitas, ainda sem nada exagerado e sem partir para o loiro."]
+   }
+  ]
+ },
+ "orientacoes": {
+  "itens": [
+   { "titulo": "Formato do rosto", "html": "<p>Seu rosto tem <strong>predominância oval</strong>, com linhas muito curvas e sem ângulos quadrados. Sorriso largo, olhar extremamente caloroso: quando você sorri, os seus olhos sorriem junto, e o rosto inteiro entra numa <strong>expressão de acolhimento, simpatia e carisma</strong>.</p><p>A moldura do cabelo, quase preta, pesa mais do que a sua pele. A estratégia é <strong>tirar esse peso e deixar o sorriso conduzir</strong>.</p>" },
+   { "titulo": "A testa e a franja", "html": "<p>A testa é <strong>alta, com entradinhas laterais</strong>, o que reforça o comprimento do rosto. A franja curtinha resolve essa região, mas, com o seu tipo de fio, ela tende a voltar para trás ao longo do dia.</p><p>Isso vai acontecer sempre, e tudo bem: não vale passar o dia modelando a franja. Nesses momentos, a testa aparece e transmite <strong>mais inteligência e abertura</strong> — não é algo para se preocupar.</p>" },
+   { "titulo": "Sobrancelhas", "html": "<p>Retas no início e <strong>curvas na cauda</strong>, em um castanho médio mais claro que o cabelo, com micropigmentação ao fundo. A cauda tende a descer e, com a pálpebra um pouco mais cheia, o olhar pode parecer caído.</p><p>Sugestão: manter a espessura, marcar um <strong>arco suave, com a cauda levemente elevada</strong> no terço externo, e limpar os fios que puxam a cauda para baixo. Quando estiver “por fazer”, o olhar cai mais — vale observar.</p>" },
+   { "titulo": "O olhar", "html": "<p>Seu olhar <strong>sorri junto com a boca</strong> — um dos traços que mais chamaram a atenção na sua consultoria. São linhas de expressão abertas, que comunicam simpatia e carisma: não é algo para esconder.</p><p>Para dar mais ênfase: um <strong>esfumado marrom</strong> para profundidade, bastante rímel e, em ocasiões especiais, cílios só na pontinha.</p>" },
+   { "titulo": "A boca", "html": "<p>O sorriso amplo é o <strong>principal ponto focal do seu rosto</strong>. Tudo que vier perto da boca deve iluminar, não pesar.</p><p>Evite batons muito escuros e pesados ou excesso de gloss. Prefira contorno e cor em <strong>tons nude e rosados</strong>, que valorizam o seu sorriso.</p>" },
+   { "titulo": "Pele e maquiagem", "html": "<p>Um <strong>corretivo ou base bem fluida</strong> uniformiza as manchinhas naturais da pele — ótimo para apresentações e ocasiões importantes.</p>" },
+   { "titulo": "Mandíbula e queixo", "html": "<p>A mandíbula tem uma <strong>transição curva</strong> e o queixo é arredondado, levemente afunilado. Não há nenhum ponto de rigidez no seu rosto: boca curva, olhos que apontam para cima, sobrancelhas e testa com curvas. Você é <strong>toda feita de acolhimento</strong>, delicadeza e simpatia.</p>" },
+   { "titulo": "Os terços da face", "html": "<p>A face se divide em razão (testa), emoção e intuição. A testa é alta; as <strong>maçãs do rosto são a parte mais larga</strong> e ganham volume ao sorrir; o terço inferior, onde está o sorriso, é equilibrado.</p><p>O rosto já entrega o <strong>sanguíneo e o fleumático</strong> de graça — calor, carisma, gentileza. O cabelo escuro traz uma leitura mais colérica, de segurança e eficiência. O que falta é <strong>estrutura e refinamento</strong> sem perder a delicadeza.</p>" },
+   { "titulo": "A cor do cabelo", "html": "<p>A sua pele pede <strong>luz, calor e cor com mais temperatura</strong> em volta do rosto. O preto atual cria um contraste muito alto com a pele clara, acentua sombras e linhas de expressão e briga com as sardas.</p><p>Respeitando os seus limites (nunca mais loiro, nunca ruivo), o alvo é <strong>chocolate, avelã, castanho dourado bege</strong>: um gloss castanho natural ou mechas finas, dois tons acima da base, iluminando onde a cor encosta na pele. Evite reflexos acobreados, vermelhos e o preto-azulado.</p>" },
+   { "titulo": "Corte e volume", "html": "<p>O ponto de partida: <strong>comprimento preservado e a franja curtinha</strong>. O que muda é a forma. Hoje o cabelo liso e fino cai como duas cortinas retas, sem volume no alto e pesado embaixo — e isso alonga ainda mais o rosto.</p><p>A proposta: <strong>camadas suaves e um contorno um pouco mais marcado só na frente</strong>, que funcione com secador e escova rotativa (ela vira as pontas para fora e cria movimento sem esforço). Sem chanel de bico, sem curto batido na nuca, sem repicado picotado.</p><p>Sem mexer no corte: <strong>tirar a risca do centro</strong> e levar o cabelo um pouco para o lado já dá volume na raiz e quebra as linhas verticais. E fica a aulinha de escova: secar a raiz para cima e para o lado oposto.</p>" },
+   { "titulo": "Os óculos", "html": "<p>Os óculos são a peça que <strong>mais entrega eficiência</strong> neste momento — mudam a imagem sem você precisar mexer no cabelo. O seu atual é bem retinho; prefira linhas curvas com uma <strong>inclinação na parte de cima</strong>, que sobe o olhar sem maquiagem.</p><p><strong>Gatinho suave em tartaruga mel</strong> (acetato texturizado): levanta o olhar, aquece a pele, traz elegância e presença. <strong>Quadrado arredondado em marrom translúcido</strong>: segurança e eficiência sem perder delicadeza. <strong>Acetato translúcido cristal ou champanhe</strong>, ou um redondo de metal dourado: deixam o rosto leve e as sardas aparecerem — desde que não sejam pequenos demais.</p><p>Evite armação preta e pesada, para não repetir no acessório o peso do cabelo.</p>" },
+   { "titulo": "Brincos e acessórios", "html": "<p>Acessórios <strong>em dourado, na altura das maçãs</strong>: uma argola média com curva que converse com o seu oval, ou brincos de botão texturizados, de formas fluidas. Trazem luz perto do rosto, elegância de trabalho e presença sem exagero.</p><p>Evite brincos longos e finos e o prata: eles alongam ainda mais o rosto, que hoje já é puxado para baixo pelo cabelo escuro. O dourado aquece a sua pele.</p>" },
+   { "titulo": "Colares e decotes", "html": "<p><strong>Linhas horizontais no colo</strong> alargam visualmente e compensam a verticalidade do rosto e do cabelo: colar curto de elos dourado ou pérolas curtas, com gola redonda.</p><p>Prefira <strong>decote em U</strong> ou médio e evite o V muito profundo. Um <strong>lenço de seda</strong> no pescoço é a forma mais rápida de trazer cor quente para perto do rosto, mesmo com o cabelo escuro.</p>" },
+   { "titulo": "A sua nova imagem", "html": "<p>Tudo junto: <strong>morena iluminada ou chocolate</strong>, camadas um pouco mais longas com a franja cortininha no mesmo comprimento, sobrancelha com a cauda elevada, <strong>óculos gatinho tartaruga mel</strong>, argola média ou brinco de botão dourado, colar curto, uma cor quente perto do rosto, blush pêssego e batom rosado quente ou nude.</p><p>Essa imagem conversa com a mulher que você é — <strong>elegante, sofisticada, simpática, eficiente</strong> — e traz calor para perto de você. Você não precisa fazer tudo nem mudar tudo: escolha o que faz sentido agora.</p>" }
+  ]
+ }
+}
